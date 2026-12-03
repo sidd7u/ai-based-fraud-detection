@@ -1,5 +1,9 @@
 # AI-Based Fraud Detection in Digital Payments
+## Live Demo
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://ai-based-fraud-detection-ckp3rbrtxjgkrf8efappo5s.streamlit.app/)
+
+Launch the interactive fraud detection application.
 A beginner-friendly college project that uses a **Random Forest** machine-learning model to classify digital-payment transactions as **Likely Legitimate** or **Possible Fraud**.
 
 ## Important project limitation
