@@ -97,20 +97,9 @@ Streamlit will open the dashboard in your browser. If it does not, open the loca
 3. The script evaluates predictions on the held-out test set and saves the model.
 4. `app.py` loads the saved model and shows predictions in a simple web dashboard.
 
-## GitHub upload
+## GitHub Repository
 
-Create a new empty GitHub repository named `ai-based-fraud-detection`. Then run these commands in the project folder:
-
-```powershell
-git init
-git add .
-git commit -m "Initial commit: digital payment fraud detection project"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/ai-based-fraud-detection.git
-git push -u origin main
-```
-
-Replace `YOUR-USERNAME` with your GitHub username. Do not upload passwords, API keys or private transaction data.
+[AI-Based Fraud Detection in Digital Payments](https://github.com/sidd7u/ai-based-fraud-detection)
 
 ## Suggested interview explanation
 
